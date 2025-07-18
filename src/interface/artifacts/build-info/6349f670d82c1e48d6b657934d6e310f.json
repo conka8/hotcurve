@@ -1,0 +1,401 @@
+{
+	"id": "6349f670d82c1e48d6b657934d6e310f",
+	"_format": "hh-sol-build-info-1",
+	"solcVersion": "0.8.10",
+	"solcLongVersion": "0.8.10+commit.fc410830",
+	"input": {
+		"language": "Solidity",
+		"sources": {
+			"hotlaunch-contracts/interface/IHotKeySwapV3Pool.sol": {
+				"content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.9;\r\n\r\ninterface IHotKeySwapV3Pool {\r\n    function slot0()\r\n        external\r\n        view\r\n        returns (\r\n            uint160 sqrtPriceX96,\r\n            int24 tick,\r\n            uint16 observationIndex,\r\n            uint16 observationCardinality,\r\n            uint16 observationCardinalityNext,\r\n            uint32 feeProtocol,\r\n            bool unlocked\r\n        );\r\n}"
+			}
+		},
+		"settings": {
+			"optimizer": {
+				"enabled": true,
+				"runs": 200
+			},
+			"outputSelection": {
+				"*": {
+					"": [
+						"ast"
+					],
+					"*": [
+						"abi",
+						"metadata",
+						"devdoc",
+						"userdoc",
+						"storageLayout",
+						"evm.legacyAssembly",
+						"evm.bytecode",
+						"evm.deployedBytecode",
+						"evm.methodIdentifiers",
+						"evm.gasEstimates",
+						"evm.assembly"
+					]
+				}
+			},
+			"remappings": []
+		}
+	},
+	"output": {
+		"contracts": {
+			"hotlaunch-contracts/interface/IHotKeySwapV3Pool.sol": {
+				"IHotKeySwapV3Pool": {
+					"abi": [
+						{
+							"inputs": [],
+							"name": "slot0",
+							"outputs": [
+								{
+									"internalType": "uint160",
+									"name": "sqrtPriceX96",
+									"type": "uint160"
+								},
+								{
+									"internalType": "int24",
+									"name": "tick",
+									"type": "int24"
+								},
+								{
+									"internalType": "uint16",
+									"name": "observationIndex",
+									"type": "uint16"
+								},
+								{
+									"internalType": "uint16",
+									"name": "observationCardinality",
+									"type": "uint16"
+								},
+								{
+									"internalType": "uint16",
+									"name": "observationCardinalityNext",
+									"type": "uint16"
+								},
+								{
+									"internalType": "uint32",
+									"name": "feeProtocol",
+									"type": "uint32"
+								},
+								{
+									"internalType": "bool",
+									"name": "unlocked",
+									"type": "bool"
+								}
+							],
+							"stateMutability": "view",
+							"type": "function"
+						}
+					],
+					"devdoc": {
+						"kind": "dev",
+						"methods": {},
+						"version": 1
+					},
+					"evm": {
+						"assembly": "",
+						"bytecode": {
+							"functionDebugData": {},
+							"generatedSources": [],
+							"linkReferences": {},
+							"object": "",
+							"opcodes": "",
+							"sourceMap": ""
+						},
+						"deployedBytecode": {
+							"functionDebugData": {},
+							"generatedSources": [],
+							"immutableReferences": {},
+							"linkReferences": {},
+							"object": "",
+							"opcodes": "",
+							"sourceMap": ""
+						},
+						"gasEstimates": null,
+						"legacyAssembly": null,
+						"methodIdentifiers": {
+							"slot0()": "3850c7bd"
+						}
+					},
+					"metadata": "{\"compiler\":{\"version\":\"0.8.10+commit.fc410830\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[],\"name\":\"slot0\",\"outputs\":[{\"internalType\":\"uint160\",\"name\":\"sqrtPriceX96\",\"type\":\"uint160\"},{\"internalType\":\"int24\",\"name\":\"tick\",\"type\":\"int24\"},{\"internalType\":\"uint16\",\"name\":\"observationIndex\",\"type\":\"uint16\"},{\"internalType\":\"uint16\",\"name\":\"observationCardinality\",\"type\":\"uint16\"},{\"internalType\":\"uint16\",\"name\":\"observationCardinalityNext\",\"type\":\"uint16\"},{\"internalType\":\"uint32\",\"name\":\"feeProtocol\",\"type\":\"uint32\"},{\"internalType\":\"bool\",\"name\":\"unlocked\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"}],\"devdoc\":{\"kind\":\"dev\",\"methods\":{},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{},\"version\":1}},\"settings\":{\"compilationTarget\":{\"hotlaunch-contracts/interface/IHotKeySwapV3Pool.sol\":\"IHotKeySwapV3Pool\"},\"evmVersion\":\"london\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\"},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[]},\"sources\":{\"hotlaunch-contracts/interface/IHotKeySwapV3Pool.sol\":{\"keccak256\":\"0x51e87560dd409166e82d2d825fecc0ff059496e5be0a32f965ec81caabcceba7\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://1b1be8534e1b3cf73349a42f9c797ec7a2b0771078f3bbd5f2dd1f818b3b1da3\",\"dweb:/ipfs/QmUnSP24g1hvaF9e96V6WVLC9sjYFuLkJV2ovStDkkDpL1\"]}},\"version\":1}",
+					"storageLayout": {
+						"storage": [],
+						"types": null
+					},
+					"userdoc": {
+						"kind": "user",
+						"methods": {},
+						"version": 1
+					}
+				}
+			}
+		},
+		"sources": {
+			"hotlaunch-contracts/interface/IHotKeySwapV3Pool.sol": {
+				"ast": {
+					"absolutePath": "hotlaunch-contracts/interface/IHotKeySwapV3Pool.sol",
+					"exportedSymbols": {
+						"IHotKeySwapV3Pool": [
+							19
+						]
+					},
+					"id": 20,
+					"license": "MIT",
+					"nodeType": "SourceUnit",
+					"nodes": [
+						{
+							"id": 1,
+							"literals": [
+								"solidity",
+								"^",
+								"0.8",
+								".9"
+							],
+							"nodeType": "PragmaDirective",
+							"src": "33:23:0"
+						},
+						{
+							"abstract": false,
+							"baseContracts": [],
+							"canonicalName": "IHotKeySwapV3Pool",
+							"contractDependencies": [],
+							"contractKind": "interface",
+							"fullyImplemented": false,
+							"id": 19,
+							"linearizedBaseContracts": [
+								19
+							],
+							"name": "IHotKeySwapV3Pool",
+							"nameLocation": "70:17:0",
+							"nodeType": "ContractDefinition",
+							"nodes": [
+								{
+									"functionSelector": "3850c7bd",
+									"id": 18,
+									"implemented": false,
+									"kind": "function",
+									"modifiers": [],
+									"name": "slot0",
+									"nameLocation": "104:5:0",
+									"nodeType": "FunctionDefinition",
+									"parameters": {
+										"id": 2,
+										"nodeType": "ParameterList",
+										"parameters": [],
+										"src": "109:2:0"
+									},
+									"returnParameters": {
+										"id": 17,
+										"nodeType": "ParameterList",
+										"parameters": [
+											{
+												"constant": false,
+												"id": 4,
+												"mutability": "mutable",
+												"name": "sqrtPriceX96",
+												"nameLocation": "184:12:0",
+												"nodeType": "VariableDeclaration",
+												"scope": 18,
+												"src": "176:20:0",
+												"stateVariable": false,
+												"storageLocation": "default",
+												"typeDescriptions": {
+													"typeIdentifier": "t_uint160",
+													"typeString": "uint160"
+												},
+												"typeName": {
+													"id": 3,
+													"name": "uint160",
+													"nodeType": "ElementaryTypeName",
+													"src": "176:7:0",
+													"typeDescriptions": {
+														"typeIdentifier": "t_uint160",
+														"typeString": "uint160"
+													}
+												},
+												"visibility": "internal"
+											},
+											{
+												"constant": false,
+												"id": 6,
+												"mutability": "mutable",
+												"name": "tick",
+												"nameLocation": "217:4:0",
+												"nodeType": "VariableDeclaration",
+												"scope": 18,
+												"src": "211:10:0",
+												"stateVariable": false,
+												"storageLocation": "default",
+												"typeDescriptions": {
+													"typeIdentifier": "t_int24",
+													"typeString": "int24"
+												},
+												"typeName": {
+													"id": 5,
+													"name": "int24",
+													"nodeType": "ElementaryTypeName",
+													"src": "211:5:0",
+													"typeDescriptions": {
+														"typeIdentifier": "t_int24",
+														"typeString": "int24"
+													}
+												},
+												"visibility": "internal"
+											},
+											{
+												"constant": false,
+												"id": 8,
+												"mutability": "mutable",
+												"name": "observationIndex",
+												"nameLocation": "243:16:0",
+												"nodeType": "VariableDeclaration",
+												"scope": 18,
+												"src": "236:23:0",
+												"stateVariable": false,
+												"storageLocation": "default",
+												"typeDescriptions": {
+													"typeIdentifier": "t_uint16",
+													"typeString": "uint16"
+												},
+												"typeName": {
+													"id": 7,
+													"name": "uint16",
+													"nodeType": "ElementaryTypeName",
+													"src": "236:6:0",
+													"typeDescriptions": {
+														"typeIdentifier": "t_uint16",
+														"typeString": "uint16"
+													}
+												},
+												"visibility": "internal"
+											},
+											{
+												"constant": false,
+												"id": 10,
+												"mutability": "mutable",
+												"name": "observationCardinality",
+												"nameLocation": "281:22:0",
+												"nodeType": "VariableDeclaration",
+												"scope": 18,
+												"src": "274:29:0",
+												"stateVariable": false,
+												"storageLocation": "default",
+												"typeDescriptions": {
+													"typeIdentifier": "t_uint16",
+													"typeString": "uint16"
+												},
+												"typeName": {
+													"id": 9,
+													"name": "uint16",
+													"nodeType": "ElementaryTypeName",
+													"src": "274:6:0",
+													"typeDescriptions": {
+														"typeIdentifier": "t_uint16",
+														"typeString": "uint16"
+													}
+												},
+												"visibility": "internal"
+											},
+											{
+												"constant": false,
+												"id": 12,
+												"mutability": "mutable",
+												"name": "observationCardinalityNext",
+												"nameLocation": "325:26:0",
+												"nodeType": "VariableDeclaration",
+												"scope": 18,
+												"src": "318:33:0",
+												"stateVariable": false,
+												"storageLocation": "default",
+												"typeDescriptions": {
+													"typeIdentifier": "t_uint16",
+													"typeString": "uint16"
+												},
+												"typeName": {
+													"id": 11,
+													"name": "uint16",
+													"nodeType": "ElementaryTypeName",
+													"src": "318:6:0",
+													"typeDescriptions": {
+														"typeIdentifier": "t_uint16",
+														"typeString": "uint16"
+													}
+												},
+												"visibility": "internal"
+											},
+											{
+												"constant": false,
+												"id": 14,
+												"mutability": "mutable",
+												"name": "feeProtocol",
+												"nameLocation": "373:11:0",
+												"nodeType": "VariableDeclaration",
+												"scope": 18,
+												"src": "366:18:0",
+												"stateVariable": false,
+												"storageLocation": "default",
+												"typeDescriptions": {
+													"typeIdentifier": "t_uint32",
+													"typeString": "uint32"
+												},
+												"typeName": {
+													"id": 13,
+													"name": "uint32",
+													"nodeType": "ElementaryTypeName",
+													"src": "366:6:0",
+													"typeDescriptions": {
+														"typeIdentifier": "t_uint32",
+														"typeString": "uint32"
+													}
+												},
+												"visibility": "internal"
+											},
+											{
+												"constant": false,
+												"id": 16,
+												"mutability": "mutable",
+												"name": "unlocked",
+												"nameLocation": "404:8:0",
+												"nodeType": "VariableDeclaration",
+												"scope": 18,
+												"src": "399:13:0",
+												"stateVariable": false,
+												"storageLocation": "default",
+												"typeDescriptions": {
+													"typeIdentifier": "t_bool",
+													"typeString": "bool"
+												},
+												"typeName": {
+													"id": 15,
+													"name": "bool",
+													"nodeType": "ElementaryTypeName",
+													"src": "399:4:0",
+													"typeDescriptions": {
+														"typeIdentifier": "t_bool",
+														"typeString": "bool"
+													}
+												},
+												"visibility": "internal"
+											}
+										],
+										"src": "161:262:0"
+									},
+									"scope": 19,
+									"src": "95:329:0",
+									"stateMutability": "view",
+									"virtual": false,
+									"visibility": "external"
+								}
+							],
+							"scope": 20,
+							"src": "60:367:0",
+							"usedErrors": []
+						}
+					],
+					"src": "33:394:0"
+				},
+				"id": 0
+			}
+		}
+	}
+}

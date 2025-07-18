@@ -1,0 +1,463 @@
+{
+	"compiler": {
+		"version": "0.8.10+commit.fc410830"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "wallet",
+						"type": "address"
+					},
+					{
+						"internalType": "string[]",
+						"name": "tokenDatas",
+						"type": "string[]"
+					},
+					{
+						"internalType": "uint256",
+						"name": "supply",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint8",
+						"name": "decimals",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "owner",
+						"type": "address"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "spender",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "value",
+						"type": "uint256"
+					}
+				],
+				"name": "Approval",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "previousOwner",
+						"type": "address"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "newOwner",
+						"type": "address"
+					}
+				],
+				"name": "OwnershipTransferred",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "from",
+						"type": "address"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "to",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "value",
+						"type": "uint256"
+					}
+				],
+				"name": "Transfer",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "_description",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "owner",
+						"type": "address"
+					},
+					{
+						"internalType": "address",
+						"name": "spender",
+						"type": "address"
+					}
+				],
+				"name": "allowance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "spender",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "approve",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "account",
+						"type": "address"
+					}
+				],
+				"name": "balanceOf",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "decimals",
+				"outputs": [
+					{
+						"internalType": "uint8",
+						"name": "",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "spender",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "subtractedValue",
+						"type": "uint256"
+					}
+				],
+				"name": "decreaseAllowance",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "spender",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "addedValue",
+						"type": "uint256"
+					}
+				],
+				"name": "increaseAllowance",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "name",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "renounceOwnership",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "symbol",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "totalSupply",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "recipient",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "transfer",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "sender",
+						"type": "address"
+					},
+					{
+						"internalType": "address",
+						"name": "recipient",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "transferFrom",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "newOwner",
+						"type": "address"
+					}
+				],
+				"name": "transferOwnership",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"owner()": {
+					"details": "Returns the address of the current owner."
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hotlaunch-contracts/contracts/Coin.sol": "Coin"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hotlaunch-contracts/context/Context.sol": {
+			"keccak256": "0xf62cef870efb01dd6c82c0e550401d5bb1aaad40fb29751a2c6b78aefeb4dd20",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://76e93520a71ed17ab5af3ad4f21873ac0a7f0bcf48cbe08a641de7255b04a236",
+				"dweb:/ipfs/QmTe2Dg74TijwFjt8zqVwexKboX8Mzri7JYB5jemreMC43"
+			]
+		},
+		"hotlaunch-contracts/contracts/Coin.sol": {
+			"keccak256": "0x1a9aa137f183d8d93506cb876fff433505adf056fa17b0a140559218620b8621",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://36710ec4114f0fbd82646d3fc800466dcf9e2eca69d5bdea98263fc1795c7bf7",
+				"dweb:/ipfs/QmPwnY35eFPeHTJtNXXKtmNzL8cFpRBZ9YHtpKZ96AP83w"
+			]
+		},
+		"hotlaunch-contracts/contracts/ERC20.sol": {
+			"keccak256": "0x32413f97d7e830e8ddc5ca0cd59dbce97c5fa472437bdc8db5001113549e95c8",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://3d25327362863dde546622d644ca49e82ac13db109b97218c527ee9921db9796",
+				"dweb:/ipfs/QmNjnrDD9idhytWY6Ar4rdu7FFuNQQqBV5J7Ph8FhHnnbx"
+			]
+		},
+		"hotlaunch-contracts/contracts/Ownable.sol": {
+			"keccak256": "0x99dba1e49bb76da49b8198af932e0a4abfaa63b734f8b85539c51fd0b6b44c45",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://bf1fbd3af51f2fcaea8886c75e38fcac3bd1a42aa2d1f7fb88720d463731ae3d",
+				"dweb:/ipfs/QmbEqP9PVnGBATX53TUB9v4tRrafdd9My2NNnkWhsGk8cn"
+			]
+		},
+		"hotlaunch-contracts/interface/IERC20.sol": {
+			"keccak256": "0x60d9262d569bfaae98a43d11618ec209cf8fc68e428c54f6d443205d6bd2ccda",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://8d9230437a2cd50bd70e8e61df307afc3463c41d90b6db6af18549c5337bee28",
+				"dweb:/ipfs/QmSyzjd4UHVF58dViSBsJndGm58mN9wrPWJNMVjbB6JK1F"
+			]
+		},
+		"hotlaunch-contracts/interface/IERC20Metadata.sol": {
+			"keccak256": "0x1d62df4bba66b295856a80f800c585516e319b94a60577a69d67a64d7187178e",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://583246898b89a2763dc8227b52c45c24848725e41fea2c5bc345d1b3c2434dd7",
+				"dweb:/ipfs/QmS1aJoRhYJxmoP5uU3Gqr8KVHaz3Uidd29c7Qj4y8DDtu"
+			]
+		},
+		"hotlaunch-contracts/lib/SafeMath.sol": {
+			"keccak256": "0x6b64b8a8feed1ffaa367421723f5d13c34b8d3ff5404ffda13b1f4127984765b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c1d491df9f76af25d32f1748317c857e15f5c40903882ab8db3dd9d1904f2edc",
+				"dweb:/ipfs/QmX5uC4v8FwrM7VvZeQqVakHAGmvkzq3oBjASk72gweKnd"
+			]
+		}
+	},
+	"version": 1
+}

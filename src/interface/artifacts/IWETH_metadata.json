@@ -1,0 +1,57 @@
+{
+	"compiler": {
+		"version": "0.8.17+commit.8df45f5f"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "deposit",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {
+				"deposit()": {
+					"notice": "Deposit ether to get wrapped ether"
+				}
+			},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hotlaunch-contracts/interface/IWETH.sol": "IWETH"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hotlaunch-contracts/interface/IWETH.sol": {
+			"keccak256": "0xdd3dcfe24b54c0d0d7ad79afa381901b0a7a2965ab281aa3adfef6088bc4a51b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://4b0024ad331d4121583044fbcc9fc14101e22a476422b2afbe7848ed07eda97e",
+				"dweb:/ipfs/QmbYMqwCbwXhqXBS9oXEVmfBYU8bmpiJLnvZKCK3FAoo8D"
+			]
+		}
+	},
+	"version": 1
+}

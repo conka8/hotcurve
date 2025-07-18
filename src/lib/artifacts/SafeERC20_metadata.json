@@ -1,0 +1,61 @@
+{
+	"compiler": {
+		"version": "0.8.10+commit.fc410830"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hotlaunch-contracts/lib/SafeERC20.sol": "SafeERC20"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hotlaunch-contracts/interface/IERC20.sol": {
+			"keccak256": "0x60d9262d569bfaae98a43d11618ec209cf8fc68e428c54f6d443205d6bd2ccda",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://8d9230437a2cd50bd70e8e61df307afc3463c41d90b6db6af18549c5337bee28",
+				"dweb:/ipfs/QmSyzjd4UHVF58dViSBsJndGm58mN9wrPWJNMVjbB6JK1F"
+			]
+		},
+		"hotlaunch-contracts/lib/Address.sol": {
+			"keccak256": "0xd400ff9b3deab44a1a45c46906b467acac9922f32c23c9233265852b0977e14a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://b30038e52fb79ecc711b81d8b09bf9732cbfd25ca68012573e1080867de8b642",
+				"dweb:/ipfs/QmZh2MNN2oJUHeUJmdxHjbmpXyjpsaGrhUKTzmASbUgQNM"
+			]
+		},
+		"hotlaunch-contracts/lib/SafeERC20.sol": {
+			"keccak256": "0x565f2a250f16d1bf49a99fd9a12a5fbcd177344f8953091162c97f7e2e52ea5a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0cff3d0476907bf7b218c5b1076585b00993d1c8bb002be52e2e8c212d1ea761",
+				"dweb:/ipfs/QmS8Hjk2ngNXC21i3ziK2beBmwDWMJF83wPfzC3RxWLqNC"
+			]
+		}
+	},
+	"version": 1
+}

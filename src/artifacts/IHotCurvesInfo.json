@@ -1,0 +1,186 @@
+{
+	"deploy": {
+		"VM:-": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"main:1": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"ropsten:3": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"rinkeby:4": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"kovan:42": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"goerli:5": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"Custom": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		}
+	},
+	"data": {
+		"bytecode": {
+			"functionDebugData": {},
+			"generatedSources": [],
+			"linkReferences": {},
+			"object": "",
+			"opcodes": "",
+			"sourceMap": ""
+		},
+		"deployedBytecode": {
+			"functionDebugData": {},
+			"generatedSources": [],
+			"immutableReferences": {},
+			"linkReferences": {},
+			"object": "",
+			"opcodes": "",
+			"sourceMap": ""
+		},
+		"gasEstimates": null,
+		"methodIdentifiers": {
+			"getAccumFee(address)": "d3adaa42",
+			"getFee(address)": "b88c9148",
+			"getFunBasicInfo(address)": "ea6d65fc",
+			"getRisingPercent(address)": "f63d6455",
+			"tokenPrice(address)": "84ba3f69"
+		}
+	},
+	"abi": [
+		{
+			"inputs": [
+				{
+					"internalType": "address",
+					"name": "hotcurve",
+					"type": "address"
+				}
+			],
+			"name": "getAccumFee",
+			"outputs": [
+				{
+					"internalType": "uint256",
+					"name": "accumFee",
+					"type": "uint256"
+				}
+			],
+			"stateMutability": "view",
+			"type": "function"
+		},
+		{
+			"inputs": [
+				{
+					"internalType": "address",
+					"name": "hotcurve",
+					"type": "address"
+				}
+			],
+			"name": "getFee",
+			"outputs": [
+				{
+					"internalType": "uint128",
+					"name": "tokensOwed0",
+					"type": "uint128"
+				},
+				{
+					"internalType": "uint128",
+					"name": "tokensOwed1",
+					"type": "uint128"
+				}
+			],
+			"stateMutability": "view",
+			"type": "function"
+		},
+		{
+			"inputs": [
+				{
+					"internalType": "address",
+					"name": "hotcurve",
+					"type": "address"
+				}
+			],
+			"name": "getFunBasicInfo",
+			"outputs": [
+				{
+					"internalType": "uint256[10]",
+					"name": "",
+					"type": "uint256[10]"
+				},
+				{
+					"internalType": "string[7]",
+					"name": "",
+					"type": "string[7]"
+				},
+				{
+					"internalType": "address[3]",
+					"name": "",
+					"type": "address[3]"
+				},
+				{
+					"internalType": "bool",
+					"name": "",
+					"type": "bool"
+				},
+				{
+					"internalType": "uint256",
+					"name": "",
+					"type": "uint256"
+				}
+			],
+			"stateMutability": "view",
+			"type": "function"
+		},
+		{
+			"inputs": [
+				{
+					"internalType": "address",
+					"name": "hotcurve",
+					"type": "address"
+				}
+			],
+			"name": "getRisingPercent",
+			"outputs": [
+				{
+					"internalType": "uint256",
+					"name": "",
+					"type": "uint256"
+				},
+				{
+					"internalType": "bool",
+					"name": "",
+					"type": "bool"
+				}
+			],
+			"stateMutability": "view",
+			"type": "function"
+		},
+		{
+			"inputs": [
+				{
+					"internalType": "address",
+					"name": "hotcurve",
+					"type": "address"
+				}
+			],
+			"name": "tokenPrice",
+			"outputs": [
+				{
+					"internalType": "uint256",
+					"name": "",
+					"type": "uint256"
+				}
+			],
+			"stateMutability": "view",
+			"type": "function"
+		}
+	]
+}

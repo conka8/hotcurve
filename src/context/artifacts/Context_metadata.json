@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.28+commit.7893614a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hotlaunch-contracts/context/Context.sol": "Context"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hotlaunch-contracts/context/Context.sol": {
+			"keccak256": "0xf62cef870efb01dd6c82c0e550401d5bb1aaad40fb29751a2c6b78aefeb4dd20",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://76e93520a71ed17ab5af3ad4f21873ac0a7f0bcf48cbe08a641de7255b04a236",
+				"dweb:/ipfs/QmTe2Dg74TijwFjt8zqVwexKboX8Mzri7JYB5jemreMC43"
+			]
+		}
+	},
+	"version": 1
+}

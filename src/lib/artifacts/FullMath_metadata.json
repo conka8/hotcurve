@@ -1,0 +1,48 @@
+{
+	"compiler": {
+		"version": "0.7.6+commit.7338295f"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"details": "Handles \"phantom overflow\" i.e., allows multiplication and division where an intermediate value overflows 256 bits",
+			"kind": "dev",
+			"methods": {},
+			"title": "Contains 512-bit math functions",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"notice": "Facilitates multiplication and division that can have overflow of an intermediate value without any loss of precision",
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hotlaunch-contracts/lib/FullMath.sol": "FullMath"
+		},
+		"evmVersion": "istanbul",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hotlaunch-contracts/lib/FullMath.sol": {
+			"keccak256": "0xc3c95d7e005f2b27b7edaac7f59a44bd330371f42162f2c4a9bf1a09a11214dc",
+			"license": "GPL-2.0-or-later",
+			"urls": [
+				"bzz-raw://2adb4027abd82a15c0575bdd06c20329d9d7fe80dd3ed03fad6cde7dbe9afd4a",
+				"dweb:/ipfs/QmQR4kZkzUz8aUGyYZ8PczDb5e6MJm5NPZCi6BBgdAxmKN"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,92 @@
+{
+	"compiler": {
+		"version": "0.8.10+commit.fc410830"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getFunBasicInfo",
+				"outputs": [
+					{
+						"internalType": "uint256[10]",
+						"name": "",
+						"type": "uint256[10]"
+					},
+					{
+						"internalType": "string[7]",
+						"name": "",
+						"type": "string[7]"
+					},
+					{
+						"internalType": "address[4]",
+						"name": "",
+						"type": "address[4]"
+					},
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					},
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getRisingPercent",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hotlaunch-contracts/Multicall.sol": "IHOTCURVES"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hotlaunch-contracts/Multicall.sol": {
+			"keccak256": "0x8188d1406584cb13a29dfa0990b0d7c5c3e9824debd27014afa0b3cf4e1576f9",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://447a0f4baa7855ab4659d98afe1843e83d56028be447d383d13be312aa12a188",
+				"dweb:/ipfs/Qmbme3UfiHpc47prpSk2stEiNiZjBHf9NfaAARntZzEYsg"
+			]
+		}
+	},
+	"version": 1
+}

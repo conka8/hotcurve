@@ -1,0 +1,453 @@
+{
+	"compiler": {
+		"version": "0.8.9+commit.e5eed63a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_feeAddress",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_feeAmount",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256[4]",
+						"name": "_featuredAmounts",
+						"type": "uint256[4]"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_virtualEthLp",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_marketCap",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "previousOwner",
+						"type": "address"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "newOwner",
+						"type": "address"
+					}
+				],
+				"name": "OwnershipTransferred",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string[]",
+						"name": "tokenDatas",
+						"type": "string[]"
+					},
+					{
+						"internalType": "uint8",
+						"name": "maxBuyAmount",
+						"type": "uint8"
+					},
+					{
+						"internalType": "uint8",
+						"name": "featureNumber",
+						"type": "uint8"
+					}
+				],
+				"name": "createHotLaunch",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "devWallet",
+				"outputs": [
+					{
+						"internalType": "address payable",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_user",
+						"type": "address"
+					}
+				],
+				"name": "funUserLists",
+				"outputs": [
+					{
+						"internalType": "address[]",
+						"name": "",
+						"type": "address[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getAllAddresses",
+				"outputs": [
+					{
+						"internalType": "address[]",
+						"name": "",
+						"type": "address[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_user",
+						"type": "address"
+					}
+				],
+				"name": "getUserContributorAddresses",
+				"outputs": [
+					{
+						"internalType": "address[]",
+						"name": "",
+						"type": "address[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "mainFee",
+				"outputs": [
+					{
+						"internalType": "uint8",
+						"name": "",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "marketCap",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "renounceOwnership",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "sharePercent",
+				"outputs": [
+					{
+						"internalType": "uint8",
+						"name": "",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "newOwner",
+						"type": "address"
+					}
+				],
+				"name": "transferOwnership",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_user",
+						"type": "address"
+					},
+					{
+						"internalType": "address",
+						"name": "_hotLaunch",
+						"type": "address"
+					}
+				],
+				"name": "updateContributors",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_newFee",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint8",
+						"name": "_mainFee",
+						"type": "uint8"
+					},
+					{
+						"internalType": "uint8",
+						"name": "_sharePercent",
+						"type": "uint8"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_marketCap",
+						"type": "uint256"
+					},
+					{
+						"internalType": "address payable",
+						"name": "_newDev",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256[4]",
+						"name": "_featuredTimes",
+						"type": "uint256[4]"
+					}
+				],
+				"name": "updateDatas",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"owner()": {
+					"details": "Returns the address of the current owner."
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hotlaunch-contracts/HotCurvesFactory.sol": "HotCurvesFactory"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hotlaunch-contracts/HotCurvesFactory.sol": {
+			"keccak256": "0x2ffe2ffe2011805510deaf09ad1ee200b4215f1d2b83ef5a4f865c163652d2ab",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://caffdaf95ce5dac5990a86e4130dcb3957de3b5c4cf59e8131b8cde442998a69",
+				"dweb:/ipfs/QmdJf5AyE8aWj12eXzzTzmsWfzKMA4wrvgH258fXXE4Khn"
+			]
+		},
+		"hotlaunch-contracts/abstract/ReentrancyGuard.sol": {
+			"keccak256": "0xa24b41ca560082b065b1b698bf78ce9b6445770f8ccdb9ea1a5660eb3e9b055c",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://3fb3e3c1da8cf93c34a74802c96f161b46ee3ddcd3fa3a81dccbea9a404e5fdf",
+				"dweb:/ipfs/QmWZqXgwkUK19j4tennQ8ctRgyPMca6SEi1o8vku16Ybvp"
+			]
+		},
+		"hotlaunch-contracts/context/Context.sol": {
+			"keccak256": "0xf62cef870efb01dd6c82c0e550401d5bb1aaad40fb29751a2c6b78aefeb4dd20",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://76e93520a71ed17ab5af3ad4f21873ac0a7f0bcf48cbe08a641de7255b04a236",
+				"dweb:/ipfs/QmTe2Dg74TijwFjt8zqVwexKboX8Mzri7JYB5jemreMC43"
+			]
+		},
+		"hotlaunch-contracts/contracts/Coin.sol": {
+			"keccak256": "0x1a9aa137f183d8d93506cb876fff433505adf056fa17b0a140559218620b8621",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://36710ec4114f0fbd82646d3fc800466dcf9e2eca69d5bdea98263fc1795c7bf7",
+				"dweb:/ipfs/QmPwnY35eFPeHTJtNXXKtmNzL8cFpRBZ9YHtpKZ96AP83w"
+			]
+		},
+		"hotlaunch-contracts/contracts/ERC20.sol": {
+			"keccak256": "0x32413f97d7e830e8ddc5ca0cd59dbce97c5fa472437bdc8db5001113549e95c8",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://3d25327362863dde546622d644ca49e82ac13db109b97218c527ee9921db9796",
+				"dweb:/ipfs/QmNjnrDD9idhytWY6Ar4rdu7FFuNQQqBV5J7Ph8FhHnnbx"
+			]
+		},
+		"hotlaunch-contracts/contracts/HotCurves.sol": {
+			"keccak256": "0x41bd387c13205691b976e00f88386015cd74c6ed23c63a39443a4acc39b0886d",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://e461be67b1c5b5f162fabf83ef73e13b9ee711f37173812c988863bf7796a33c",
+				"dweb:/ipfs/QmVUZcdDUE89zW3qbq7PiAm9XJK5kkzTDYWCZ1HzU7Rgch"
+			]
+		},
+		"hotlaunch-contracts/contracts/Ownable.sol": {
+			"keccak256": "0x99dba1e49bb76da49b8198af932e0a4abfaa63b734f8b85539c51fd0b6b44c45",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://bf1fbd3af51f2fcaea8886c75e38fcac3bd1a42aa2d1f7fb88720d463731ae3d",
+				"dweb:/ipfs/QmbEqP9PVnGBATX53TUB9v4tRrafdd9My2NNnkWhsGk8cn"
+			]
+		},
+		"hotlaunch-contracts/interface/IERC20.sol": {
+			"keccak256": "0x60d9262d569bfaae98a43d11618ec209cf8fc68e428c54f6d443205d6bd2ccda",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://8d9230437a2cd50bd70e8e61df307afc3463c41d90b6db6af18549c5337bee28",
+				"dweb:/ipfs/QmSyzjd4UHVF58dViSBsJndGm58mN9wrPWJNMVjbB6JK1F"
+			]
+		},
+		"hotlaunch-contracts/interface/IERC20Metadata.sol": {
+			"keccak256": "0x1d62df4bba66b295856a80f800c585516e319b94a60577a69d67a64d7187178e",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://583246898b89a2763dc8227b52c45c24848725e41fea2c5bc345d1b3c2434dd7",
+				"dweb:/ipfs/QmS1aJoRhYJxmoP5uU3Gqr8KVHaz3Uidd29c7Qj4y8DDtu"
+			]
+		},
+		"hotlaunch-contracts/interface/IFactoryContract.sol": {
+			"keccak256": "0x4e8918869a78a7f0f947640890ab966bbd923a668a50cfb4260465deaebf2823",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1956c1a15de55ae466baa700622dac87e2602c8dad2c1713a674e04525abe20c",
+				"dweb:/ipfs/QmTGMiGb7NWa3Tgbag8kMad77jBZsrxVdt1c2ygKPifeR2"
+			]
+		},
+		"hotlaunch-contracts/interface/IHotKeySwapV3Pool.sol": {
+			"keccak256": "0x51e87560dd409166e82d2d825fecc0ff059496e5be0a32f965ec81caabcceba7",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1b1be8534e1b3cf73349a42f9c797ec7a2b0771078f3bbd5f2dd1f818b3b1da3",
+				"dweb:/ipfs/QmUnSP24g1hvaF9e96V6WVLC9sjYFuLkJV2ovStDkkDpL1"
+			]
+		},
+		"hotlaunch-contracts/interface/INonfungiblePositionManager.sol": {
+			"keccak256": "0x3086694cb83388197e003d3ef0b3eb68d9a0386b016095587bed7be584ee055f",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7851ab81733cc8f1d5c39c6da9a4fd41bcc6984d149188d1a3fd64f65ccf6151",
+				"dweb:/ipfs/QmXwmerLPAuYJc7TUNZPdCLwXgvoS8jhRGMcbCnGzoKYUm"
+			]
+		},
+		"hotlaunch-contracts/interface/ISwapRouter.sol": {
+			"keccak256": "0x6eed6d46088a99780c0e0e7dede8945a97d199c2cea9f1aa2f7445e9b1600893",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7dc40e7121a2322b313af4e622b3aa0e5d8e9a0fde4ffe7657ce982a7400638c",
+				"dweb:/ipfs/Qmcb5rXSKDg8bqzLFuhZVHUFvjEpiwdP98VYnD5UwP5xWj"
+			]
+		},
+		"hotlaunch-contracts/interface/IWETH.sol": {
+			"keccak256": "0xdd3dcfe24b54c0d0d7ad79afa381901b0a7a2965ab281aa3adfef6088bc4a51b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://4b0024ad331d4121583044fbcc9fc14101e22a476422b2afbe7848ed07eda97e",
+				"dweb:/ipfs/QmbYMqwCbwXhqXBS9oXEVmfBYU8bmpiJLnvZKCK3FAoo8D"
+			]
+		},
+		"hotlaunch-contracts/lib/Address.sol": {
+			"keccak256": "0xd400ff9b3deab44a1a45c46906b467acac9922f32c23c9233265852b0977e14a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://b30038e52fb79ecc711b81d8b09bf9732cbfd25ca68012573e1080867de8b642",
+				"dweb:/ipfs/QmZh2MNN2oJUHeUJmdxHjbmpXyjpsaGrhUKTzmASbUgQNM"
+			]
+		},
+		"hotlaunch-contracts/lib/SafeERC20.sol": {
+			"keccak256": "0x565f2a250f16d1bf49a99fd9a12a5fbcd177344f8953091162c97f7e2e52ea5a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0cff3d0476907bf7b218c5b1076585b00993d1c8bb002be52e2e8c212d1ea761",
+				"dweb:/ipfs/QmS8Hjk2ngNXC21i3ziK2beBmwDWMJF83wPfzC3RxWLqNC"
+			]
+		},
+		"hotlaunch-contracts/lib/SafeMath.sol": {
+			"keccak256": "0x6b64b8a8feed1ffaa367421723f5d13c34b8d3ff5404ffda13b1f4127984765b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c1d491df9f76af25d32f1748317c857e15f5c40903882ab8db3dd9d1904f2edc",
+				"dweb:/ipfs/QmX5uC4v8FwrM7VvZeQqVakHAGmvkzq3oBjASk72gweKnd"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,75 @@
+{
+	"compiler": {
+		"version": "0.8.10+commit.fc410830"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "tokenA",
+						"type": "address"
+					},
+					{
+						"internalType": "address",
+						"name": "tokenB",
+						"type": "address"
+					},
+					{
+						"internalType": "uint24",
+						"name": "fee",
+						"type": "uint24"
+					}
+				],
+				"name": "getPool",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "pool",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hotlaunch-contracts/interface/IHotKeySwapV3Factory.sol": "IHotKeySwapV3Factory"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hotlaunch-contracts/interface/IHotKeySwapV3Factory.sol": {
+			"keccak256": "0xc1fcd6440bf1e464e14b879447cfb23a40700393082f0d21c10f1289746d1a19",
+			"license": "GPL-2.0-or-later",
+			"urls": [
+				"bzz-raw://def8940e6819cfc71ec172b55dc291e0b97202d6dba30c510e7ac2dab9c6c2b0",
+				"dweb:/ipfs/QmTzFArMYeHuxTUBMW6YabFH64FvQyHMAqvfgyTjz1DFRi"
+			]
+		}
+	},
+	"version": 1
+}

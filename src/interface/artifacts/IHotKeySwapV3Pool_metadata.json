@@ -1,0 +1,89 @@
+{
+	"compiler": {
+		"version": "0.8.10+commit.fc410830"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "slot0",
+				"outputs": [
+					{
+						"internalType": "uint160",
+						"name": "sqrtPriceX96",
+						"type": "uint160"
+					},
+					{
+						"internalType": "int24",
+						"name": "tick",
+						"type": "int24"
+					},
+					{
+						"internalType": "uint16",
+						"name": "observationIndex",
+						"type": "uint16"
+					},
+					{
+						"internalType": "uint16",
+						"name": "observationCardinality",
+						"type": "uint16"
+					},
+					{
+						"internalType": "uint16",
+						"name": "observationCardinalityNext",
+						"type": "uint16"
+					},
+					{
+						"internalType": "uint32",
+						"name": "feeProtocol",
+						"type": "uint32"
+					},
+					{
+						"internalType": "bool",
+						"name": "unlocked",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hotlaunch-contracts/interface/IHotKeySwapV3Pool.sol": "IHotKeySwapV3Pool"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hotlaunch-contracts/interface/IHotKeySwapV3Pool.sol": {
+			"keccak256": "0x51e87560dd409166e82d2d825fecc0ff059496e5be0a32f965ec81caabcceba7",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1b1be8534e1b3cf73349a42f9c797ec7a2b0771078f3bbd5f2dd1f818b3b1da3",
+				"dweb:/ipfs/QmUnSP24g1hvaF9e96V6WVLC9sjYFuLkJV2ovStDkkDpL1"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,118 @@
+{
+	"compiler": {
+		"version": "0.8.10+commit.fc410830"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "previousOwner",
+						"type": "address"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "newOwner",
+						"type": "address"
+					}
+				],
+				"name": "OwnershipTransferred",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "renounceOwnership",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "newOwner",
+						"type": "address"
+					}
+				],
+				"name": "transferOwnership",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"constructor": {
+					"details": "Initializes the contract setting the deployer as the initial owner."
+				},
+				"owner()": {
+					"details": "Returns the address of the current owner."
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hotlaunch-contracts/contracts/Ownable.sol": "Ownable"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hotlaunch-contracts/context/Context.sol": {
+			"keccak256": "0xf62cef870efb01dd6c82c0e550401d5bb1aaad40fb29751a2c6b78aefeb4dd20",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://76e93520a71ed17ab5af3ad4f21873ac0a7f0bcf48cbe08a641de7255b04a236",
+				"dweb:/ipfs/QmTe2Dg74TijwFjt8zqVwexKboX8Mzri7JYB5jemreMC43"
+			]
+		},
+		"hotlaunch-contracts/contracts/Ownable.sol": {
+			"keccak256": "0x99dba1e49bb76da49b8198af932e0a4abfaa63b734f8b85539c51fd0b6b44c45",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://bf1fbd3af51f2fcaea8886c75e38fcac3bd1a42aa2d1f7fb88720d463731ae3d",
+				"dweb:/ipfs/QmbEqP9PVnGBATX53TUB9v4tRrafdd9My2NNnkWhsGk8cn"
+			]
+		}
+	},
+	"version": 1
+}

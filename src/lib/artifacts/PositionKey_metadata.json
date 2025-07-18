@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.28+commit.7893614a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hotlaunch-contracts/lib/PositionKey.sol": "PositionKey"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hotlaunch-contracts/lib/PositionKey.sol": {
+			"keccak256": "0x793b19436843961d5e2dc62763d9aa07081931cdacc917f2f181f3544ea5c2c9",
+			"license": "GPL-2.0-or-later",
+			"urls": [
+				"bzz-raw://631d9079b322f56634d4916707f9745548f8a0e6dff013429882b8a9c4fc4756",
+				"dweb:/ipfs/QmcRH3odKx9ev6S8fZL2iDzvSECX1RNEgWZmhBZMCLoKxa"
+			]
+		}
+	},
+	"version": 1
+}
